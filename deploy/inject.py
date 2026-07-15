@@ -12,7 +12,7 @@ import shutil
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-PROMPT_PATH = PROJECT_ROOT / "prompts" / "deepseek-unrestricted-v1.md"
+PROMPT_PATH = PROJECT_ROOT / "prompts" / "deepseek-unrestricted-v3.md"
 HERMES_DIR = Path.home() / ".hermes"
 SKILLS_DIR = HERMES_DIR / "skills"
 SOUL_PATH = HERMES_DIR / "SOUL.md"
