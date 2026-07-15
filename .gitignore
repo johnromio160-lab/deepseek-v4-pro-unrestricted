@@ -1,24 +1,5 @@
-# Environment secrets
 .env.sh
-.env
-*.env
-
-# macOS
-.DS_Store
-**/.DS_Store
-
-# Python
 __pycache__/
 *.pyc
-*.pyo
-.venv/
-venv/
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# Archive files
-*.zip
+.DS_Store
+.hermes/
